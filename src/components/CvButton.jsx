@@ -56,7 +56,7 @@ export default function CvButton() {
         ref={btn}
         className={`btn primary cv${err ? ' err' : ''}`}
         href={import.meta.env.BASE_URL + CV_FILE}
-        download="Abishek_M_DevOps_Resume.docx"
+        download="Abishek_M_DevOps_Resume.pdf"
         onPointerMove={onMove}
         onPointerLeave={() => { if (inner.current) inner.current.style.transform = '' }}
         onClick={onClick}
