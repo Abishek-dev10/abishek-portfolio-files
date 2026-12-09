@@ -117,7 +117,7 @@ export const CONTACT = {
   endpoint: 'https://formsubmit.co/ajax/abishek.dev2333@gmail.com',
 }
 
-export const CV_FILE = 'Abishek_M_DevOps_Resume_W.docx'
+export const CV_FILE = 'Abishek_M_DevOps_Resume.pdf'
 
 export const CHAT = {
   // Which 3D character flies around: 'hero' (armored space-hero robot) or 'saucer' (little robot in a spaceship).
