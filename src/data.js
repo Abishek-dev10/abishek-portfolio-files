@@ -55,7 +55,7 @@ export const JOBS = [
     ],
   },
   {
-    when: 'Apr 2025 – Jun 2025',
+    when: 'Apr 2025 – Jul 2025',
     title: 'DevOps Engineer',
     org: 'Impact Infotech Pvt. Ltd',
     points: [
